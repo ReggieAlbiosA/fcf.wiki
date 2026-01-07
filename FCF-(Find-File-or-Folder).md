@@ -1,5 +1,3 @@
-# FCF (Find File or Folder)
-
 > A fast, interactive file and folder finder with parallel search and real-time streaming results.
 
 **FCF** is an interactive command-line tool for finding files and folders with advanced pattern matching, real-time streaming results, and easy navigation. Think of it as `find` with a friendly interface - interactive prompts, color-coded output, and instant navigation.
